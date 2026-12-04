@@ -1,0 +1,17 @@
+PASOS PARA CONVERTIR TU PAGINA EN APP
+
+1. Subi TODOS estos archivos juntos (en la misma carpeta) a un hosting con HTTPS:
+   Netlify (app.netlify.com/drop: arrastras la carpeta), Vercel o GitHub Pages.
+   Tambien podes usar tu dominio, por ejemplo entreletrasbygaby.com/app
+
+2. Abri la direccion en el celular:
+   - Android (Chrome): menu de los 3 puntos > "Instalar app".
+   - iPhone (Safari): boton Compartir > "Agregar a pantalla de inicio".
+
+3. Para el APK de descarga directa (Android):
+   - Entra a pwabuilder.com y pega la direccion de tu pagina.
+   - Toca "Package for stores" > Android > Generate.
+   - Descargas un .zip con el APK. Compartilo por link para que lo instalen.
+
+Archivos: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png,
+icon-maskable-512.png, apple-touch-icon.png
